@@ -9,9 +9,6 @@ Because some files just aren\'t insecurely massive enough.
 
 It works by copying the original file and padding the copy with extra zero bytes until it reaches the target size.
 
-## Joke Disclaimer
-This is the opposite of compression. It\'s like buying a vacuum-sealed pillow and then shipping it with bricks.
-
 ## Requirements
 - Python 3.10+
 - Tkinter (usually included with standard Python installs)
